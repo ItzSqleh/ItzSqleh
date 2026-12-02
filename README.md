@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ItzSqleh">
-    <img src="https://komarev.com/ghpvc/?username=ItzSqleh&style=flat-square&color=blue" alt="Profile views" />
+    <img src="https://komarev.com/ghpvc/?username=ItzSqleh&style=flat-square&color=blue" alt="Profile Views" />
   </a>
 </p>
 
@@ -15,8 +15,8 @@
 I'm A Python Developer With An Interest In Artificial Intelligence, Data Science, And Software Development.
 
 - Interested In AI, Machine Learning, And Data-Driven Applications.
-- Passionate About Building Software And Exploring New Technologies.
 - Experienced In Web Development And Creative Content Production.
+- Passionate About Building Software And Exploring New Technologies.
 - Open To Learning, Collaboration, And Interesting Projects.
 
 **Email:** [MSalehNasrabadi@Gmail.com](mailto:MSalehNasrabadi@gmail.com)  
