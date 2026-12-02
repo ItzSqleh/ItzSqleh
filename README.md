@@ -119,21 +119,6 @@ I'm A Python Developer With An Interest In Artificial Intelligence, Data Science
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=ItzSqleh&theme=transparent&hide_border=true"
-    alt="GitHub Contribution Streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ItzSqleh&theme=github-compact&hide_border=true"
-    alt="GitHub Contribution Activity Graph"
-    width="100%"
-  />
-</p>
-
 ---
 
 ## Interests
